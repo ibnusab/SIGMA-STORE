@@ -1,0 +1,355 @@
+{
+  "roles": [
+    {
+      "id": 1,
+      "nama_role": "admin",
+      "deskripsi": "Administrator dengan akses penuh sistem"
+    },
+    {
+      "id": 2,
+      "nama_role": "kasir",
+      "deskripsi": "Kasir dengan akses mengelola pesanan offline/online"
+    },
+    {
+      "id": 3,
+      "nama_role": "customer",
+      "deskripsi": "Pelanggan dengan akses belanja online"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@sigmastore.com",
+      "password": "password",
+      "role_id": 1
+    },
+    {
+      "id": 2,
+      "username": "kasir1",
+      "email": "kasir1@sigmastore.com",
+      "password": "password",
+      "role_id": 2
+    },
+    {
+      "id": 3,
+      "username": "budi",
+      "email": "budi@gmail.com",
+      "password": "password",
+      "role_id": 3
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "nama_lengkap": "Super Admin Sigma",
+      "no_hp": "081234567890",
+      "foto": "default_avatar.png"
+    }
+  ],
+  "kasir": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "nama_lengkap": "Kasir Sigma Store",
+      "no_hp": "081234567891",
+      "foto": "default_avatar.png"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "user_id": 3,
+      "nama_lengkap": "Budi Santoso",
+      "no_hp": "085712345678",
+      "foto": "default_avatar.png"
+    }
+  ],
+  "alamat": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "label_alamat": "Rumah",
+      "penerima": "Budi Santoso",
+      "no_hp": "085712345678",
+      "provinsi": "DKI Jakarta",
+      "kota_kabupaten": "Jakarta Selatan",
+      "kecamatan": "Kebayoran Baru",
+      "kode_pos": "12110",
+      "detail_alamat": "Jl. Melati No. 45 RT 02 RW 05",
+      "status_utama": 1
+    }
+  ],
+  "kategori": [
+    {
+      "id": 1,
+      "nama_kategori": "Handphone & Gadget",
+      "slug": "handphone-gadget"
+    },
+    {
+      "id": 2,
+      "nama_kategori": "Komputer & Laptop",
+      "slug": "komputer-laptop"
+    },
+    {
+      "id": 3,
+      "nama_kategori": "Aksesoris Elektronik",
+      "slug": "aksesoris-elektronik"
+    },
+    {
+      "id": 4,
+      "nama_kategori": "Pakaian Pria",
+      "slug": "pakaian-pria"
+    }
+  ],
+  "brand": [
+    {
+      "id": 1,
+      "nama_brand": "Apple",
+      "slug": "apple"
+    },
+    {
+      "id": 2,
+      "nama_brand": "Samsung",
+      "slug": "samsung"
+    },
+    {
+      "id": 3,
+      "nama_brand": "Asus",
+      "slug": "asus"
+    },
+    {
+      "id": 4,
+      "nama_brand": "Xiaomi",
+      "slug": "xiaomi"
+    }
+  ],
+  "produk": [
+    {
+      "id": 1,
+      "kategori_id": 1,
+      "brand_id": 1,
+      "sku": "AP-IP15P",
+      "barcode": "195949023141",
+      "nama_produk": "iPhone 15 Pro 128GB",
+      "slug": "iphone-15-pro-128gb",
+      "deskripsi": "Apple iPhone 15 Pro, body titanium, chip A17 Pro super kencang, kamera 48MP.",
+      "harga": 20999000,
+      "diskon": 5,
+      "stok": 15,
+      "min_stok": 3,
+      "berat": 187,
+      "foto_utama": "iphone15pro.png",
+      "status": "aktif",
+      "unggulan": 1
+    },
+    {
+      "id": 2,
+      "kategori_id": 1,
+      "brand_id": 2,
+      "sku": "SS-S24U",
+      "barcode": "880609530491",
+      "nama_produk": "Samsung Galaxy S24 Ultra 256GB",
+      "slug": "samsung-galaxy-s24-ultra-256gb",
+      "deskripsi": "Samsung Galaxy S24 Ultra, AI camera 200MP, layar cerah Dynamic AMOLED 2X, S-Pen included.",
+      "harga": 21999000,
+      "diskon": 10,
+      "stok": 8,
+      "min_stok": 2,
+      "berat": 232,
+      "foto_utama": "s24ultra.png",
+      "status": "aktif",
+      "unggulan": 1
+    },
+    {
+      "id": 3,
+      "kategori_id": 2,
+      "brand_id": 3,
+      "sku": "AS-ROGG16",
+      "barcode": "471108190281",
+      "nama_produk": "ASUS ROG Zephyrus G16",
+      "slug": "asus-rog-zephyrus-g16",
+      "deskripsi": "Laptop gaming tipis premium Asus ROG Zephyrus G16, Intel Core i9, RTX 4070, RAM 32GB, SSD 1TB.",
+      "harga": 35999000,
+      "diskon": 0,
+      "stok": 5,
+      "min_stok": 2,
+      "berat": 1850,
+      "foto_utama": "rog_g16.png",
+      "status": "aktif",
+      "unggulan": 1
+    },
+    {
+      "id": 4,
+      "kategori_id": 3,
+      "brand_id": 4,
+      "sku": "XM-PWB20",
+      "barcode": "693417772341",
+      "nama_produk": "Redmi Power Bank 20000mAh 18W",
+      "slug": "redmi-power-bank-20000mah-18w",
+      "deskripsi": "Power bank berkapasitas besar dari Xiaomi, fast charging 18W, dual port input/output.",
+      "harga": 249000,
+      "diskon": 15,
+      "stok": 50,
+      "min_stok": 10,
+      "berat": 420,
+      "foto_utama": "powerbank_redmi.png",
+      "status": "aktif",
+      "unggulan": 0
+    }
+  ],
+  "produk_gambar": [],
+  "kurir": [
+    {
+      "id": 1,
+      "nama_kurir": "JNE",
+      "layanan": "REG (Reguler)",
+      "tarif_per_kg": 10000
+    },
+    {
+      "id": 2,
+      "nama_kurir": "JNE",
+      "layanan": "YES (Yakin Esok Sampai)",
+      "tarif_per_kg": 22000
+    },
+    {
+      "id": 3,
+      "nama_kurir": "SiCepat",
+      "layanan": "REG (Reguler)",
+      "tarif_per_kg": 9000
+    },
+    {
+      "id": 4,
+      "nama_kurir": "POS Indonesia",
+      "layanan": "Kilat Khusus",
+      "tarif_per_kg": 8000
+    }
+  ],
+  "banner": [
+    {
+      "id": 1,
+      "judul": "Mega Promo Gadget Impian",
+      "deskripsi": "Dapatkan diskon hingga 15% untuk iPhone dan Samsung Galaxy terbaru hanya di Sigma Store!",
+      "gambar": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1200&q=80",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "judul": "Laptop Gaming Super Gahar",
+      "deskripsi": "ASUS ROG & TUF Gaming sikat habis! Free aksesoris gaming eksklusif.",
+      "gambar": "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1200&q=80",
+      "link": "#"
+    }
+  ],
+  "voucher": [
+    {
+      "id": 1,
+      "kode_voucher": "SIGMAGADGET",
+      "tipe": "nominal",
+      "nilai": 500000,
+      "min_belanja": 10000000,
+      "kuota": 50,
+      "tanggal_mulai": "2026-01-01",
+      "tanggal_berakhir": "2026-12-31",
+      "status": "aktif"
+    },
+    {
+      "id": 2,
+      "kode_voucher": "SIGMAMERDEKA",
+      "tipe": "persen",
+      "nilai": 10,
+      "min_belanja": 150000,
+      "kuota": 100,
+      "tanggal_mulai": "2026-08-01",
+      "tanggal_berakhir": "2026-08-31",
+      "status": "aktif"
+    }
+  ],
+  "cart_item": [],
+  "orders": [
+    {
+      "id": 1,
+      "kode_order": "ORD-20260721-0001",
+      "customer_id": 1,
+      "tanggal_order": "2026-07-20 14:32:00",
+      "total_belanja": 20999000,
+      "potongan_voucher": 500000,
+      "ongkir": 10000,
+      "total_bayar": 20509000,
+      "status_order": "diproses",
+      "catatan": "Tolong bungkus bubble wrap tebal.",
+      "alamat_pengiriman": "Budi Santoso - 085712345678 - DKI Jakarta, Jakarta Selatan, Kebayoran Baru, 12110 (Jl. Melati No. 45 RT 02 RW 05)",
+      "kurir_info": "JNE - REG (Reguler)",
+      "resi": "JN0923847291"
+    }
+  ],
+  "order_detail": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "produk_id": 1,
+      "nama_produk": "iPhone 15 Pro 128GB",
+      "harga_beli": 20999000,
+      "diskon": 5,
+      "qty": 1,
+      "subtotal": 19949050
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "metode_pembayaran": "transfer",
+      "bukti_pembayaran": "bukti_dummy.png",
+      "status_pembayaran": "terverifikasi",
+      "tanggal_bayar": "2026-07-20 14:40:00",
+      "verifikator_user_id": 1
+    }
+  ],
+  "review": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "produk_id": 1,
+      "rating": 5,
+      "ulasan": "Iphone-nya ori 100%, pengiriman cepat banget dan dibungkus rapi. Terima kasih Sigma Store!",
+      "balasan_admin": "Terima kasih banyak Kak Budi atas ulasannya! Selamat menikmati device barunya.",
+      "created_at": "2026-07-20 18:00:00"
+    }
+  ],
+  "activity_log": [
+    {
+      "id": 3,
+      "user_id": 1,
+      "aktivitas": "Login",
+      "detail": "User admin login dengan role admin",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-07-22 07:38:35"
+    },
+    {
+      "id": 1,
+      "user_id": 1,
+      "aktivitas": "Login Admin",
+      "detail": "Admin login sukses",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-07-21 09:00:00"
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "aktivitas": "Checkout",
+      "detail": "Checkout sukses ORD-20260721-0001",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-07-20 14:32:00"
+    }
+  ],
+  "settings": {
+    "nama_toko": "SIGMA STORE",
+    "alamat_toko": "Ruko Emerald Blok B No. 12, Sudirman, Jakarta Selatan",
+    "no_telp_toko": "021-99887766",
+    "email_toko": "support@sigmastore.com",
+    "instagram_toko": "@sigmastore_official",
+    "logo_toko": "logo.png"
+  }
+}
